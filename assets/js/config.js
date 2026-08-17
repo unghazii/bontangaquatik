@@ -6,7 +6,7 @@
 
 const CONFIG = {
   // ⚠️ GANTI dengan URL Web App dari Apps Script
-  API_URL: 'https://script.google.com/macros/s/AKfycbyNTcjN9PU3LH1HqOZRpCD7wqI4ehjhHMSC9q3Jyx5_9Cb0AOQ-KAVs6VNVaYw4IkJZ9g/exec',
+  API_URL: 'https://script.google.com/macros/s/AKfycbz8CxJn10U7T_dicZLjMd2XPupVKlQzgTruyMx_pfeBDrah4x5G2zJLf7la5Ay2XCJQwQ/exec',
 
   // Brand
   BRAND_NAME: 'Bontang Akuatik',
